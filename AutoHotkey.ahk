@@ -7,7 +7,7 @@
         WinActivate
         WinWaitActive("ahk_exe speedcrunch.exe")
     } else {
-        Run("C:\Progs\SpeedCrunch\speedcrunch.exe")
+        Run("C:\Progs\SpeedCrunch\SpeedCrunch\speedcrunch.exe")
         WinWait("ahk_exe speedcrunch.exe")
         WinActivate
         WinWaitActive("ahk_exe speedcrunch.exe")
